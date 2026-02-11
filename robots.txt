@@ -1,0 +1,12 @@
+# Robots.txt for FinScope Insights
+# Last Updated: 1 December 2025
+
+User-agent: *
+Allow: /
+
+# Disallow service pages from indexing
+Disallow: /thanks.html
+
+# Sitemap location
+Sitemap: https://www.finscopeinsights.com/sitemap.xml
+
